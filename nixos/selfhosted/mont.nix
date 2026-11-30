@@ -15,6 +15,14 @@
     bleEnabled = true;
     bleWatchMac = "C5:4C:46:40:42:01";
     bleAuthKeyFile = "/var/lib/mont/ble-auth-key";
+
+    # Watch map-tile builder (/maps/*): mkgmap vendored from upstream.
+    # The mont NixOS module adds jdk + osmium-tool to the service PATH
+    # automatically when this is set.
+    mkgmapJar = "${pkgs.fetchzip {
+      url = "https://www.mkgmap.org.uk/download/mkgmap-r4924.zip";
+      hash = "sha256-8h2TBo1zUHFtyWN1ro4DOxnk7Ypx1QlTb4ePpA/d6bU=";
+    }}/mkgmap.jar";
     llmApiUrl = "https://openrouter.ai/api/v";
     llmModel = "deepseek/deepseek-v4-flash";
     verbosity = 0;
@@ -57,6 +65,9 @@
       bleEnabled = true;
       bleWatchMac = "C5:4C:46:40:42:01";
       bleAuthKeyFile = "/var/lib/mont/ble-auth-key";
+
+      # Watch map-tile builder (/maps/*) — defined in the let above
+      inherit mkgmapJar;
 
       # LLM integration
       inherit llmApiUrl llmModel;

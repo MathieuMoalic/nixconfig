@@ -37,13 +37,9 @@
       blaz
       bouedig
       air
-      gpx2img
       mont
       koun
       dawarich
-      searx
-      openclaw
-      redlib
     ];
   };
 }

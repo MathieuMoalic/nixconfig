@@ -419,11 +419,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793196053,
-        "narHash": "sha256-kf1V5RXQYy14GXszsTQEaSDkPIfWaE4v7KwxyzV1QRc=",
+        "lastModified": 1795981091,
+        "narHash": "sha256-MhPdDYIue786udw/yLSG2os4FfzkEdK3FA9TH7M734A=",
         "owner": "MathieuMoalic",
         "repo": "mont",
-        "rev": "ecdca886e1d5406be2cd6134973e18f719145b60",
+        "rev": "16593aa6e231682c12e823d77cc4d203de945869",
         "type": "github"
       },
       "original": {
@@ -571,11 +571,11 @@
     },
     "nixpkgs_7": {
       "locked": {
-        "lastModified": 1795258312,
-        "narHash": "sha256-IEuDsf80ubivfpidbRsIm30HVo7PZIdZt1stRsbaY4Y=",
+        "lastModified": 1795963614,
+        "narHash": "sha256-n1a5xx+EsopmJXtW7iCKm/ZdWxndx4FJT8ZFpGbvkXo=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "94c3211b0ee8ba969a3f12eb4aff8ba0f72971dd",
+        "rev": "9aa1957a97793db1ac0df0b9f6a9d1da286a24f9",
         "type": "github"
       },
       "original": {

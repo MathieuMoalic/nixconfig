@@ -34,7 +34,7 @@
           ])
           ++ (lib.optionals (osConfig.networking.hostName == "zagreus") [
             " desc:Guangxi Century Innovation Display Electronics Co. Ltd 27G1S 0000000000000, 2560x1440@240, 0x0, 1"
-            "desc:AOC Q27G4 18DRCHA000926, 2560x1440@60, 2560x0, 1"
+            "desc:AOC Q27G4 18DRCHA000926, 2560x1440@180, 2560x0, 1"
           ]);
         windowrule = [
           "match:class org.wezfurlong.wezterm, render_unfocused on"

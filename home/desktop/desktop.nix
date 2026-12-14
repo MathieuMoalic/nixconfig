@@ -21,7 +21,7 @@
       libnotify
       wl-clipboard
       ripdrag
-      vscode
+      # vscode
       deezer-enhanced
       libreoffice
       mpv
@@ -34,7 +34,9 @@
       slurp
       grim
       gamescope
-      protonup-qt
+      unstable.protonup-qt
+      heroic
+      unstable.umu-launcher
     ];
     programs = {
       fish.shellAliases = {

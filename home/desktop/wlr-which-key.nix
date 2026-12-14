@@ -67,11 +67,11 @@
             cmd = "${pkgs.steam}/bin/steam";
           }
           ++ [
-            {
-              key = "c";
-              desc = "VSCode";
-              cmd = "${pkgs.vscode}/bin/code";
-            }
+            # {
+            #   key = "c";
+            #   desc = "VSCode";
+            #   cmd = "${pkgs.vscode}/bin/code";
+            # }
             {
               key = "x";
               desc = "zcode";

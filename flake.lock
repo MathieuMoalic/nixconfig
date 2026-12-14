@@ -108,11 +108,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1793224254,
-        "narHash": "sha256-gq4hGtcC9PiGPeZahKowWYKNj9/HsOnOLPJl4c32UaA=",
+        "lastModified": 1797173635,
+        "narHash": "sha256-8NleRToffGLdL6KPQoYQDb9aB64tx7XT9TdWFAWknIw=",
         "owner": "MathieuMoalic",
         "repo": "bouedig",
-        "rev": "8a60859e2dd7013b16d66023b01d35d0d0c0740d",
+        "rev": "353bcb56f92be2d8c696b30400f38f7f6833acd7",
         "type": "github"
       },
       "original": {
@@ -571,11 +571,11 @@
     },
     "nixpkgs_7": {
       "locked": {
-        "lastModified": 1796497007,
-        "narHash": "sha256-OLXAYm7X3o5DT6GcQrD/RzZ5EzR1gPrAja/KVTvVoYI=",
+        "lastModified": 1796961681,
+        "narHash": "sha256-qKfKNbrQdLlr6oLhAnLBy0DauTxLahtUDAolnDLX+2s=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "3c1b4aef12b6d7161428c0a4caf721a9ebc69277",
+        "rev": "d80303f81960ce9fb2a936d5346dc2d84b847b6f",
         "type": "github"
       },
       "original": {
